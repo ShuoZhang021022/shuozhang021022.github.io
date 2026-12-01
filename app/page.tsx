@@ -72,7 +72,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="news" className="content-section news-section" aria-labelledby="news-title">
+        <section id="news" className="content-section news-section" aria-labelledby="news-title" style={{ display: "none" }}>
           <h2 id="news-title">News</h2>
           <div className="section-content">
             <article className="news-item">
